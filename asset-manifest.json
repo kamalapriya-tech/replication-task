@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ac67c41d.css",
+    "main.js": "/static/js/main.f6981b53.js",
+    "static/js/453.5a05ad74.chunk.js": "/static/js/453.5a05ad74.chunk.js",
+    "static/media/who1.jpg": "/static/media/who1.4af50768265c1903e9c8.jpg",
+    "static/media/event2.jpeg": "/static/media/event2.91880832305c1ddad66f.jpeg",
+    "static/media/home.jpg": "/static/media/home.f4477635e4f521c9b466.jpg",
+    "static/media/home1.jpg": "/static/media/home1.3a3f7b72aafe794fefa2.jpg",
+    "static/media/who4.jpg": "/static/media/who4.b67d0ce1c5ba9260b9b7.jpg",
+    "static/media/git1.jpeg": "/static/media/git1.b3c571f8d48357779a2c.jpeg",
+    "static/media/home2.jpg": "/static/media/home2.6316049438c4a2a6f594.jpg",
+    "static/media/git2.jpeg": "/static/media/git2.cc8da4db4631af6a70f2.jpeg",
+    "static/media/who2.jpg": "/static/media/who2.5828d6b7cacbf6734f48.jpg",
+    "static/media/artist.jpeg": "/static/media/artist.31cde9c0cac87910e640.jpeg",
+    "static/media/logo (2).png": "/static/media/logo (2).c9972aa2413678d927b3.png",
+    "static/media/event1.jpg": "/static/media/event1.9d691fd81fbaa6efc7e2.jpg",
+    "static/media/collections4.jpg": "/static/media/collections4.afa955449f4df104a5dc.jpg",
+    "static/media/who3.jpg": "/static/media/who3.b75a246411ed930c5ffd.jpg",
+    "static/media/collections3.jpg": "/static/media/collections3.bde8c311f1b922c6353e.jpg",
+    "static/media/event3.jpg": "/static/media/event3.7473617622883d1e9e96.jpg",
+    "static/media/who5.jpg": "/static/media/who5.04736095fe97253d1f83.jpg",
+    "static/media/collections1.jpg": "/static/media/collections1.0e2d683b0da1ec953fb3.jpg",
+    "static/media/collections2.jpg": "/static/media/collections2.ace8b6930b9c64945e6e.jpg",
+    "index.html": "/index.html",
+    "main.ac67c41d.css.map": "/static/css/main.ac67c41d.css.map",
+    "main.f6981b53.js.map": "/static/js/main.f6981b53.js.map",
+    "453.5a05ad74.chunk.js.map": "/static/js/453.5a05ad74.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac67c41d.css",
+    "static/js/main.f6981b53.js"
+  ]
+}
